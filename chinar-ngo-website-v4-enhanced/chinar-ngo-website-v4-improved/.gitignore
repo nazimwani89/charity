@@ -1,0 +1,7 @@
+# Chinar NGO Website - Enhanced
+
+.env
+node_modules/
+data/
+*.log
+.DS_Store

@@ -1,0 +1,41 @@
+<section id="impact" class="impact-section">
+    <div class="container">
+        <div class="section-header">
+            <h2><%= content.impact.title %></h2>
+            <p class="section-subtitle"><%= content.impact.subtitle %></p>
+        </div>
+        
+        <div class="impact-grid">
+            <% content.impact.stats.forEach(stat => { %>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="<%= stat.icon %>"></i>
+                    </div>
+                    <div class="impact-number" data-target="<%= stat.number %>"><%= stat.number %></div>
+                    <div class="impact-label"><%= stat.label %></div>
+                </div>
+            <% }); %>
+        </div>
+        
+        <div class="impact-testimonial">
+            <div class="testimonial-content">
+                <div class="testimonial-image">
+                    <% if (content.impact.testimonial && content.impact.testimonial.image && content.impact.testimonial.image.trim() !== '') { %>
+                        <img src="<%= content.impact.testimonial.image %>" alt="Community Impact" onerror="this.src='https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400'">
+                    <% } else { %>
+                        <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400" alt="Community Impact">
+                    <% } %>
+                </div>
+                <div class="testimonial-text">
+                    <h3><%= (content.impact.testimonial && content.impact.testimonial.heading) ? content.impact.testimonial.heading : 'Creating Sustainable Change' %></h3>
+                    <% if (content.impact.testimonial && content.impact.testimonial.text && content.impact.testimonial.text.trim() !== '') { %>
+                        <p><%= content.impact.testimonial.text %></p>
+                    <% } %>
+                    <div class="testimonial-author">
+                        <strong><%= (content.impact.testimonial && content.impact.testimonial.author) ? content.impact.testimonial.author : 'Foundation Team' %></strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

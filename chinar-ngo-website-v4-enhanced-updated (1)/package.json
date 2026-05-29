@@ -1,0 +1,32 @@
+{
+  "name": "chinar-charity-foundation",
+  "version": "2.0.0",
+  "description": "Chinar Charity Foundation - NGO Website with Cloudinary Integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "ngo",
+    "charity",
+    "express",
+    "nodejs",
+    "cloudinary"
+  ],
+  "author": "Chinar Charity Foundation",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "body-parser": "^1.20.2",
+    "cloudinary": "^2.5.1",
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "multer": "^2.0.0",
+    "nodemailer": "^7.0.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
